@@ -4,7 +4,7 @@ Mục tiêu: thành thạo Python qua việc luyện bài trên LeetCode và Hac
 
 ## 📊 Tiến độ
 - LeetCode: 1 bài
-- HackerRank: 46 bài (Introduction 7 · Basic Data Types 6 · Strings 13 · Sets 13 · Math 7)
+- HackerRank: 56 bài (Introduction 7 · Basic Data Types 6 · Strings 13 · Sets 13 · Math 7 · Collections 6 · Built-Ins 1 · Date and Time 1 · Errors and Exceptions 2)
 - Khác: 1 bài
 
 ## 📁 Cấu trúc
@@ -84,6 +84,32 @@ Mục tiêu: thành thạo Python qua việc luyện bài trên LeetCode và Hac
 | [Power - Mod Power](https://www.hackerrank.com/challenges/python-power-mod-power/problem) | [Python](<hackerrank/math/power-mod power.py>) |
 | [Integers Come In All Sizes](https://www.hackerrank.com/challenges/python-integers-come-in-all-sizes/problem) | [Python](<hackerrank/math/intergers come in all sizes.py>) |
 | [Triangle Quest](https://www.hackerrank.com/challenges/python-quest-1/problem) | [Python](<hackerrank/math/triangle quest.py>) |
+
+### HackerRank – Collections
+| Bài | Lời giải |
+|-----|----------|
+| [collections.Counter()](https://www.hackerrank.com/challenges/collections-counter/problem) | [Python](hackerrank/collections/counter.py) |
+| [DefaultDict Tutorial](https://www.hackerrank.com/challenges/defaultdict-tutorial/problem) | [Python](hackerrank/collections/defaultdict.py) |
+| [Collections.namedtuple()](https://www.hackerrank.com/challenges/py-collections-namedtuple/problem) | [Python](hackerrank/collections/namedtuple.py) |
+| [Collections.OrderedDict()](https://www.hackerrank.com/challenges/py-collections-ordereddict/problem) | [Python](hackerrank/collections/ordereddict.py) |
+| [Word Order](https://www.hackerrank.com/challenges/word-order/problem) | [Python](hackerrank/collections/wordorder.py) |
+| [Collections.deque()](https://www.hackerrank.com/challenges/py-collections-deque/problem) | [Python](hackerrank/collections/deque.py) |
+
+### HackerRank – Built-Ins
+| Bài | Lời giải |
+|-----|----------|
+| [Zipped!](https://www.hackerrank.com/challenges/zipped/problem) | [Python](hackerrank/built-ins/zipped.py) |
+
+### HackerRank – Date and Time
+| Bài | Lời giải |
+|-----|----------|
+| [Calendar Module](https://www.hackerrank.com/challenges/calendar-module/problem) | [Python](<hackerrank/date and time/calendar module.py>) |
+
+### HackerRank – Errors and Exceptions
+| Bài | Lời giải |
+|-----|----------|
+| [Exceptions](https://www.hackerrank.com/challenges/exceptions/problem) | [Python](<hackerrank/error and exceptions/exceptions.py>) |
+| [Incorrect Regex](https://www.hackerrank.com/challenges/incorrect-regex/problem) | [Python](<hackerrank/error and exceptions/incorrect regex.py>) |
 
 ### Khác
 | Bài | Mô tả | Lời giải |
