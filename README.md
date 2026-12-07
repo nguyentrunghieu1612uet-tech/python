@@ -4,8 +4,8 @@ Mục tiêu: thành thạo Python qua việc luyện bài trên LeetCode và Hac
 
 ## 📊 Tiến độ
 - LeetCode: 1 bài
-- HackerRank: 56 bài (Introduction 7 · Basic Data Types 6 · Strings 13 · Sets 13 · Math 7 · Collections 6 · Built-Ins 1 · Date and Time 1 · Errors and Exceptions 2)
-- Khác: 1 bài
+- HackerRank: 60 bài (Introduction 7 · Basic Data Types 6 · Strings 13 · Sets 13 · Math 7 · Collections 6 · Built-Ins 1 · Date and Time 1 · Errors and Exceptions 2 · Classes 2 · Python Functionals 2)
+- Khác: 2 bài
 
 ## 📁 Cấu trúc
 - `leetcode/` – lời giải LeetCode
@@ -111,10 +111,23 @@ Mục tiêu: thành thạo Python qua việc luyện bài trên LeetCode và Hac
 | [Exceptions](https://www.hackerrank.com/challenges/exceptions/problem) | [Python](<hackerrank/error and exceptions/exceptions.py>) |
 | [Incorrect Regex](https://www.hackerrank.com/challenges/incorrect-regex/problem) | [Python](<hackerrank/error and exceptions/incorrect regex.py>) |
 
+### HackerRank – Classes
+| Bài | Lời giải |
+|-----|----------|
+| [Classes: Dealing with Complex Numbers](https://www.hackerrank.com/challenges/class-1-dealing-with-complex-numbers/problem) | [Python](<hackerrank/oop/dealing with complex numbers.py>) |
+| [Class 2 - Find the Torsional Angle](https://www.hackerrank.com/challenges/class-2-find-the-torsional-angle/problem) | [Python](<hackerrank/oop/find the torsional angle.py>) |
+
+### HackerRank – Python Functionals
+| Bài | Lời giải |
+|-----|----------|
+| [Map and Lambda Function](https://www.hackerrank.com/challenges/map-and-lambda-expression/problem) | [Python](<hackerrank/python functionals/map and lambda.py>) |
+| [Reduce Function](https://www.hackerrank.com/challenges/reduce-function/problem) | [Python](<hackerrank/python functionals/reduce function.py>) |
+
 ### Khác
 | Bài | Mô tả | Lời giải |
 |-----|-------|----------|
 | Phương pháp chia đôi | Tìm nghiệm phương trình mạch diode bằng bisection | [Python](other/bisection.py) |
+| Lớp `Student` | Luyện OOP: lưu điểm, thêm điểm, tính điểm trung bình | [Python](other/oop.py) |
 
 ## 👤 Tác giả
 Hiếu – K71 UET
